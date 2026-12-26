@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wise Bloods — TWB</title>
+<meta name="description" content="Official site of The Wise Bloods (TWB). Music, tour dates, merch and more.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a href="#home" class="nav-mark">
+      <img src="assets/TWB-logo-white.svg" alt="TWB" class="nav-logo">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#music">Music</a></li>
+      <li><a href="#tour">Tour</a></li>
+      <li><a href="#merch">Merch</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section id="home" class="hero">
+    <div class="hero-media">
+      <img src="assets/hero-band.jpg" alt="The Wise Bloods standing in a graffitied doorway" class="hero-photo">
+      <div class="hero-scrim"></div>
+    </div>
+    <div class="hero-content">
+      <img src="assets/TWB-logo-white.svg" alt="TWB" class="hero-mark">
+      <p class="hero-sub">The&nbsp;Wise&nbsp;Bloods</p>
+      <a href="#music" class="btn btn-ghost">Listen now</a>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to content">
+      <span></span>
+    </a>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="section-inner about-grid">
+      <div class="about-media">
+        <img src="assets/TWB-badge-icon.png" alt="The Wise Bloods emblem" class="about-badge">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">About</p>
+        <h2 class="section-title">The&nbsp;Wise&nbsp;Bloods</h2>
+        <p class="body-text">
+          Four voices, one wall of sound. The Wise Bloods write the kind of songs
+          that sound best loud, played off the back of a truck, echoing down a
+          brick alley at midnight. This is where the story starts —
+          <!-- TODO: replace with the band's real bio copy -->
+          swap this paragraph for your actual bio when it's ready.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="music" class="section music">
+    <div class="section-inner">
+      <p class="eyebrow">Music</p>
+      <h2 class="section-title">Listen</h2>
+      <div class="platform-grid">
+        <!-- TODO: swap these href="#" placeholders for your real streaming links -->
+        <a href="#" class="platform-card">
+          <span class="platform-name">Spotify</span>
+          <span class="platform-cta">Listen →</span>
+        </a>
+        <a href="#" class="platform-card">
+          <span class="platform-name">Apple Music</span>
+          <span class="platform-cta">Listen →</span>
+        </a>
+        <a href="#" class="platform-card">
+          <span class="platform-name">YouTube</span>
+          <span class="platform-cta">Watch →</span>
+        </a>
+        <a href="#" class="platform-card">
+          <span class="platform-name">Bandcamp</span>
+          <span class="platform-cta">Listen →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tour" class="section tour">
+    <div class="section-inner">
+      <p class="eyebrow">Tour</p>
+      <h2 class="section-title">Dates</h2>
+      <!-- TODO: replace this empty state with real tour-date rows once shows are booked -->
+      <div class="tour-empty">
+        <p>No shows booked yet — check back soon.</p>
+      </div>
+      <!--
+      Example row markup for when dates exist:
+      <ul class="tour-list">
+        <li class="tour-row">
+          <span class="tour-date">12 MAR 2027</span>
+          <span class="tour-venue">The Forum — London, UK</span>
+          <a href="#" class="btn btn-small">Tickets</a>
+        </li>
+      </ul>
+      -->
+    </div>
+  </section>
+
+  <section id="merch" class="section merch">
+    <div class="section-inner">
+      <p class="eyebrow">Merch</p>
+      <h2 class="section-title">Shop</h2>
+      <p class="body-text merch-lede">
+        The full collection — tees, hoodies and more — lives on our store.
+      </p>
+      <!-- TODO: point this at your Ecwid storefront URL -->
+      <a href="#" class="btn btn-solid">Shop the store →</a>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="section-inner contact-grid">
+      <div class="contact-copy">
+        <p class="eyebrow">Stay in touch</p>
+        <h2 class="section-title">Join the list</h2>
+        <p class="body-text">New music, show announcements, nothing else.</p>
+
+        <!--
+          TODO: wire this up to a real form backend — e.g. create a free
+          endpoint at https://formspree.io and replace YOUR_FORM_ID below.
+          Formspree posts the submission straight to your inbox, no server needed.
+        -->
+        <form class="signup-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <label class="sr-only" for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <button type="submit" class="btn btn-solid">Sign up</button>
+        </form>
+
+        <div class="contact-details">
+          <p><span class="contact-label">Booking</span> <!-- TODO: real email --> booking@example.com</p>
+          <p><span class="contact-label">Press</span> <!-- TODO: real email --> press@example.com</p>
+        </div>
+
+        <ul class="social-row">
+          <!-- TODO: replace with real social URLs -->
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">X</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <img src="assets/TWB-logo-white.svg" alt="TWB" class="footer-mark">
+  <p>&copy; <span id="year"></span> The Wise Bloods. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
