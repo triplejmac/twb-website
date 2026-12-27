@@ -198,7 +198,14 @@ a{ color: inherit; text-decoration: none; }
 .tour-widget-col{ min-width: 0; }
 
 /* merch */
-.merch-lede{ margin-bottom: 1.75rem; }
+.merch-grid{
+  display: grid; gap: 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  margin-bottom: 2rem;
+}
+.merch-item{ min-height: 280px; }
+.merch-fallback-lede{ margin: 0; }
+.merch-fallback-lede a{ color: var(--chrome); border-bottom: 1px solid var(--magenta); }
 
 /* contact */
 .contact{ border-top: 1px solid var(--rule); }

@@ -153,10 +153,199 @@
     <div class="section-inner">
       <p class="eyebrow">Merch</p>
       <h2 class="section-title">Shop</h2>
-      <p class="body-text merch-lede">
-        The full collection — tees, hoodies and more — lives on our store.
+
+      <div class="merch-grid" id="merch-grid">
+        <div id="product-component-15321024037243" class="merch-item"></div>
+        <div id="product-component-15195480097147" class="merch-item"></div>
+        <div id="product-component-15195461845371" class="merch-item"></div>
+        <div id="product-component-15195393524091" class="merch-item"></div>
+        <div id="product-component-15192602837371" class="merch-item"></div>
+        <div id="product-component-14864667541883" class="merch-item"></div>
+        <div id="product-component-8504874107173" class="merch-item"></div>
+        <div id="product-component-8504684347685" class="merch-item"></div>
+        <div id="product-component-8074569285925" class="merch-item"></div>
+        <div id="product-component-8074564075813" class="merch-item"></div>
+        <div id="product-component-8063049138469" class="merch-item"></div>
+        <div id="product-component-8063048778021" class="merch-item"></div>
+        <div id="product-component-8063048581413" class="merch-item"></div>
+        <div id="product-component-8063048155429" class="merch-item"></div>
+        <div id="product-component-8063047270693" class="merch-item"></div>
+      </div>
+      <script type="text/javascript">
+      /*<![CDATA[*/
+      (function () {
+        var scriptURL = 'https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
+        if (window.ShopifyBuy) {
+          if (window.ShopifyBuy.UI) {
+            ShopifyBuyInit();
+          } else {
+            loadScript();
+          }
+        } else {
+          loadScript();
+        }
+        function loadScript() {
+          var script = document.createElement('script');
+          script.async = true;
+          script.src = scriptURL;
+          (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(script);
+          script.onload = ShopifyBuyInit;
+        }
+        function ShopifyBuyInit() {
+          var client = ShopifyBuy.buildClient({
+            domain: '8649b6.myshopify.com',
+            storefrontAccessToken: '6414e4c92afe52eee5ba9c312c33e56d',
+          });
+          var buyButtonOptions = {
+            "product": {
+              "styles": {
+                "product": {
+                  "text-align": "left",
+                  "@media (min-width: 601px)": { "max-width": "100%", "margin-left": "0", "margin-bottom": "0" }
+                },
+                "button": {
+                  ":hover": { "background-color": "#7c1928" },
+                  "background-color": "#8a1c2c",
+                  ":focus": { "background-color": "#7c1928" },
+                  "border-radius": "6px"
+                },
+                "title": { "font-family": "Oswald, sans-serif", "font-weight": "500", "color": "#f4efe8" },
+                "price": { "font-family": "Oswald, sans-serif", "color": "#a4908c" }
+              },
+              "text": { "button": "Add to cart" }
+            },
+            "modalProduct": {
+              "contents": { "img": false, "imgWithCarousel": true, "button": false, "buttonWithQuantity": true },
+              "styles": {
+                "product": { "@media (min-width: 601px)": { "max-width": "100%", "margin-left": "0", "margin-bottom": "0" } },
+                "button": {
+                  ":hover": { "background-color": "#7c1928" },
+                  "background-color": "#8a1c2c",
+                  ":focus": { "background-color": "#7c1928" }
+                }
+              },
+              "text": { "button": "Add to cart" }
+            },
+            "cart": {
+              "styles": {
+                "button": {
+                  ":hover": { "background-color": "#7c1928" },
+                  "background-color": "#8a1c2c",
+                  ":focus": { "background-color": "#7c1928" }
+                }
+              },
+              "text": { "total": "Subtotal", "button": "Checkout" }
+            },
+            "toggle": {
+              "styles": {
+                "toggle": {
+                  "background-color": "#8a1c2c",
+                  ":hover": { "background-color": "#7c1928" },
+                  ":focus": { "background-color": "#7c1928" }
+                }
+              }
+            }
+          };
+          ShopifyBuy.UI.onReady(client).then(function (ui) {
+      ui.createComponent('product', {
+        id: '15321024037243',
+        node: document.getElementById('product-component-15321024037243'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '15195480097147',
+        node: document.getElementById('product-component-15195480097147'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '15195461845371',
+        node: document.getElementById('product-component-15195461845371'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '15195393524091',
+        node: document.getElementById('product-component-15195393524091'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '15192602837371',
+        node: document.getElementById('product-component-15192602837371'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '14864667541883',
+        node: document.getElementById('product-component-14864667541883'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '8504874107173',
+        node: document.getElementById('product-component-8504874107173'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '8504684347685',
+        node: document.getElementById('product-component-8504684347685'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '8074569285925',
+        node: document.getElementById('product-component-8074569285925'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '8074564075813',
+        node: document.getElementById('product-component-8074564075813'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '8063049138469',
+        node: document.getElementById('product-component-8063049138469'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '8063048778021',
+        node: document.getElementById('product-component-8063048778021'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '8063048581413',
+        node: document.getElementById('product-component-8063048581413'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '8063048155429',
+        node: document.getElementById('product-component-8063048155429'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      }),
+      ui.createComponent('product', {
+        id: '8063047270693',
+        node: document.getElementById('product-component-8063047270693'),
+        moneyFormat: '%C2%A3%7B%7Bamount%7D%7D',
+        options: buyButtonOptions,
+      })
+          });
+        }
+      })();
+      /*]]>*/
+      </script>
+
+      <p class="body-text merch-lede merch-fallback-lede">
+        Prefer the full store experience? <a href="https://www.thewisebloods.com/online-store" target="_blank" rel="noopener">Shop on thewisebloods.com →</a>
       </p>
-      <a href="https://www.thewisebloods.com/online-store" class="btn btn-solid" target="_blank" rel="noopener">Shop the store →</a>
     </div>
   </section>
 
