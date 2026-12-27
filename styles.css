@@ -191,11 +191,9 @@ a{ color: inherit; text-decoration: none; }
 
 /* tour */
 .tour{ background: var(--bg-2); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
-.tour-widgets{
-  display: grid; gap: 2.5rem;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-}
+.tour-widgets{ display: flex; justify-content: center; }
 .tour-widget-col{ min-width: 0; }
+.tour-widget-col-solo{ width: 100%; max-width: 560px; }
 
 /* merch */
 .merch-grid{
