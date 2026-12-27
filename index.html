@@ -104,20 +104,48 @@
     <div class="section-inner">
       <p class="eyebrow">Tour</p>
       <h2 class="section-title">Dates</h2>
-      <!-- TODO: replace this empty state with real tour-date rows once shows are booked -->
-      <div class="tour-empty">
-        <p>No shows booked yet — check back soon.</p>
+      <div class="tour-widgets">
+        <div class="tour-widget-col">
+          <a class="bit-widget-initializer"
+            data-artist-name="id_14350774"
+            data-app-id="9dc60fe301f5f6f3a3a7af05e24cbf50"
+            data-background-color="transparent"
+            data-separator-color="#2c1116"
+            data-text-color="#f4efe8"
+            data-font="Oswald"
+            data-auto-style="false"
+            data-display-local-dates="false"
+            data-display-past-dates="false"
+            data-display-limit="5"
+            data-link-text="TICKETS"
+            data-link-color="#0c0607"
+            data-link-background-color="#f4efe8"
+            data-display-start-time="false"
+            data-display-logo="true"></a>
+          <script charset="utf-8" src="https://widgetv3.bandsintown.com/main.min.js"></script>
+        </div>
+        <div class="tour-widget-col">
+          <a href="https://www.songkick.com/artists/9192239" class="songkick-widget"
+            data-theme="dark"
+            data-track-button="on"
+            data-detect-style="off"
+            data-background-color="rgb(21,10,11,1)"
+            data-font-color="rgb(244,239,232,1)"
+            data-button-bg-color="rgb(244,239,232,1)"
+            data-button-text-color="rgb(12,6,7,1)"
+            data-locale="en"
+            data-other-artists="on"
+            data-share-button="on"
+            data-country-filter="on"
+            data-rsvp="on"
+            data-request-show="on"
+            data-past-events="off"
+            data-past-events-offtour="off"
+            data-remind-me="off"
+            style="display: none;"></a>
+          <script src="//widget-app.songkick.com/injector/9192239"></script>
+        </div>
       </div>
-      <!--
-      Example row markup for when dates exist:
-      <ul class="tour-list">
-        <li class="tour-row">
-          <span class="tour-date">12 MAR 2027</span>
-          <span class="tour-venue">The Forum — London, UK</span>
-          <a href="#" class="btn btn-small">Tickets</a>
-        </li>
-      </ul>
-      -->
     </div>
   </section>
 
@@ -128,8 +156,7 @@
       <p class="body-text merch-lede">
         The full collection — tees, hoodies and more — lives on our store.
       </p>
-      <!-- TODO: point this at your Ecwid storefront URL -->
-      <a href="#" class="btn btn-solid">Shop the store →</a>
+      <a href="https://www.thewisebloods.com/online-store" class="btn btn-solid" target="_blank" rel="noopener">Shop the store →</a>
     </div>
   </section>
 
@@ -140,14 +167,13 @@
         <h2 class="section-title">Join the list</h2>
         <p class="body-text">New music, show announcements, nothing else.</p>
 
-        <!--
-          TODO: wire this up to a real form backend — e.g. create a free
-          endpoint at https://formspree.io and replace YOUR_FORM_ID below.
-          Formspree posts the submission straight to your inbox, no server needed.
-        -->
-        <form class="signup-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <form class="signup-form" action="https://thewisebloods.us21.list-manage.com/subscribe/post?u=4e08def0489525d0724543cbc&amp;id=d1eeefd00c" method="POST" target="_blank" novalidate>
           <label class="sr-only" for="email">Email address</label>
-          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <input type="email" id="email" name="EMAIL" placeholder="you@example.com" required>
+          <!-- Mailchimp bot-protection honeypot — must stay present and empty -->
+          <div aria-hidden="true" style="position:absolute; left:-5000px;">
+            <input type="text" name="b_4e08def0489525d0724543cbc_d1eeefd00c" tabindex="-1" value="">
+          </div>
           <button type="submit" class="btn btn-solid">Sign up</button>
         </form>
 
