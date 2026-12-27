@@ -204,8 +204,6 @@ a{ color: inherit; text-decoration: none; }
   margin-bottom: 2rem;
 }
 .merch-item{ min-height: 280px; }
-.merch-fallback-lede{ margin: 0; }
-.merch-fallback-lede a{ color: var(--chrome); border-bottom: 1px solid var(--magenta); }
 
 /* contact */
 .contact{ border-top: 1px solid var(--rule); }
