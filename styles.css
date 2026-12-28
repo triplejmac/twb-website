@@ -195,25 +195,69 @@ a{ color: inherit; text-decoration: none; }
 .tour-widget-col{ min-width: 0; }
 .tour-widget-col-solo{ width: 100%; max-width: 560px; }
 
-/* merch */
-.merch-grid{
-  display: grid; gap: 1.75rem;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  margin-bottom: 2rem;
+/* merch carousel */
+.merch-carousel-wrap{
+  position: relative;
+  isolation: isolate;
+  border-radius: 18px;
+  overflow: hidden;
+  padding: clamp(2rem, 6vw, 3.25rem) clamp(2.25rem, 7vw, 4rem);
 }
+.merch-carousel-bg{
+  position: absolute; inset: -4%;
+  background:
+    linear-gradient(180deg, rgba(12,6,7,0.65), rgba(12,6,7,0.8)),
+    url('assets/hero-band.jpg') center / cover no-repeat;
+  filter: blur(20px) saturate(1.15);
+  transform: scale(1.1);
+  z-index: 0;
+}
+.merch-carousel{
+  position: relative; z-index: 1;
+  display: flex; gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding: 0.25rem 0.25rem 0.5rem;
+  scrollbar-width: none;
+}
+.merch-carousel::-webkit-scrollbar{ display: none; }
 .merch-item{
+  flex: 0 0 min(300px, 78vw);
+  scroll-snap-align: center;
   background: var(--chrome);
   border-radius: 12px;
   overflow: hidden;
-  min-height: 360px;
-  box-shadow: 0 10px 28px -12px rgba(0,0,0,0.6);
+  min-height: 400px;
+  box-shadow: 0 14px 32px -12px rgba(0,0,0,0.65);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 .merch-item:hover{
   transform: translateY(-4px);
-  box-shadow: 0 16px 36px -12px rgba(0,0,0,0.7);
+  box-shadow: 0 20px 40px -12px rgba(0,0,0,0.75);
 }
 .merch-item iframe{ display: block; }
+
+.carousel-arrow{
+  position: absolute; top: 50%; transform: translateY(-50%);
+  z-index: 2;
+  width: 46px; height: 46px; border-radius: 50%;
+  border: 1px solid rgba(244,239,232,0.3);
+  background: rgba(12,6,7,0.55);
+  backdrop-filter: blur(4px);
+  color: var(--chrome);
+  font-size: 1.7rem; line-height: 1;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.carousel-arrow:hover{ background: var(--panel-hi); transform: translateY(-50%) scale(1.08); }
+.carousel-arrow-left{ left: clamp(0.5rem, 2vw, 1.25rem); }
+.carousel-arrow-right{ right: clamp(0.5rem, 2vw, 1.25rem); }
+
+@media (max-width: 560px){
+  .carousel-arrow{ width: 38px; height: 38px; font-size: 1.4rem; }
+}
 
 /* contact */
 .contact{ border-top: 1px solid var(--rule); }

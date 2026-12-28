@@ -14,3 +14,14 @@ links.querySelectorAll('a').forEach(link => {
     toggle.setAttribute('aria-expanded', 'false');
   });
 });
+
+const carousel = document.getElementById('merch-grid');
+if (carousel) {
+  const step = () => (carousel.querySelector('.merch-item')?.offsetWidth || 300) + 24;
+  document.querySelector('.carousel-arrow-left')?.addEventListener('click', () => {
+    carousel.scrollBy({ left: -step(), behavior: 'smooth' });
+  });
+  document.querySelector('.carousel-arrow-right')?.addEventListener('click', () => {
+    carousel.scrollBy({ left: step(), behavior: 'smooth' });
+  });
+}
