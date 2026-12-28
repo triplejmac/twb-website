@@ -17,7 +17,7 @@ links.querySelectorAll('a').forEach(link => {
 
 const carousel = document.getElementById('merch-grid');
 if (carousel) {
-  const step = () => (carousel.querySelector('.merch-item')?.offsetWidth || 300) + 24;
+  const step = () => (carousel.querySelector('.merch-slide')?.offsetWidth || 400) + 12;
   document.querySelector('.carousel-arrow-left')?.addEventListener('click', () => {
     carousel.scrollBy({ left: -step(), behavior: 'smooth' });
   });
@@ -25,3 +25,20 @@ if (carousel) {
     carousel.scrollBy({ left: step(), behavior: 'smooth' });
   });
 }
+
+document.querySelectorAll('.merch-slide-share').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const url = btn.dataset.url;
+    const title = btn.dataset.title;
+    if (navigator.share) {
+      try { await navigator.share({ title, url }); } catch (e) { /* user cancelled */ }
+    } else {
+      try {
+        await navigator.clipboard.writeText(url);
+        const original = btn.textContent;
+        btn.textContent = '✓';
+        setTimeout(() => { btn.textContent = original; }, 1500);
+      } catch (e) { /* clipboard unavailable */ }
+    }
+  });
+});
