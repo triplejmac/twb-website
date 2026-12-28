@@ -197,11 +197,23 @@ a{ color: inherit; text-decoration: none; }
 
 /* merch */
 .merch-grid{
-  display: grid; gap: 1.5rem;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  display: grid; gap: 1.75rem;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   margin-bottom: 2rem;
 }
-.merch-item{ min-height: 280px; }
+.merch-item{
+  background: var(--chrome);
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 360px;
+  box-shadow: 0 10px 28px -12px rgba(0,0,0,0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.merch-item:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px -12px rgba(0,0,0,0.7);
+}
+.merch-item iframe{ display: block; }
 
 /* contact */
 .contact{ border-top: 1px solid var(--rule); }
