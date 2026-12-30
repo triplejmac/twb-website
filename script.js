@@ -42,3 +42,30 @@ document.querySelectorAll('.merch-slide-share').forEach(btn => {
     }
   });
 });
+
+const signupModal = document.getElementById('signup-modal');
+if (signupModal) {
+  const DISMISS_KEY = 'twb_signup_modal_dismissed';
+
+  const closeModal = () => {
+    signupModal.hidden = true;
+    try { localStorage.setItem(DISMISS_KEY, '1'); } catch (e) { /* storage unavailable */ }
+  };
+
+  signupModal.querySelectorAll('[data-signup-close]').forEach(el => {
+    el.addEventListener('click', closeModal);
+  });
+  signupModal.querySelector('form')?.addEventListener('submit', () => {
+    try { localStorage.setItem(DISMISS_KEY, '1'); } catch (e) { /* storage unavailable */ }
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !signupModal.hidden) closeModal();
+  });
+
+  let alreadyDismissed = false;
+  try { alreadyDismissed = localStorage.getItem(DISMISS_KEY) === '1'; } catch (e) { /* storage unavailable */ }
+
+  if (!alreadyDismissed) {
+    setTimeout(() => { signupModal.hidden = false; }, 6000);
+  }
+}
